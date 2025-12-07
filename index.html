@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Gener Cardenas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 70%;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .header img {
+            width: 130px;
+            height: 130px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 3px solid #3498db;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+            font-size: 32px;
+        }
+
+        .sub {
+            font-size: 15px;
+            margin-top: 5px;
+        }
+
+        h2 {
+            margin-top: 25px;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+        }
+
+        p, li {
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        ul { margin-top: 5px; }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: #2177b6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <img src="Gradpic.jpg" alt="Profile Photo">
+        
+        <div>
+            <h1>GENE​R CARDENAS</h1>
+            <p class="sub">
+                Address: Zone 4, Camarao, Narvacan, Ilocos Sur <br>
+                Phone: 09534321404 | Email: cardenasgener65@gmail.com
+            </p>
+        </div>
+    </div>
+
+    <h2>CAREER OBJECTIVES</h2>
+    <p>Seeking a web development role to create user-friendly websites and improve online experiences.</p>
+
+    <h2>PERSONAL BACKGROUND</h2>
+    <p><strong>Date of Birth:</strong> September 8, 2005</p>
+    <p><strong>Place of Birth:</strong> Vigan City</p>
+    <p><strong>Civil Status:</strong> Single</p>
+    <p><strong>Citizenship:</strong> Filipino</p>
+    <p><strong>Religion:</strong> Roman Catholic</p>
+    <p><strong>Height:</strong> 1.72 m</p>
+    <p><strong>Weight:</strong> 71 kg</p>
+    <p><strong>Father's Name:</strong> Reynante Cardenas</p>
+    <p><strong>Mother's Name:</strong> Guadalope Cardenas</p>
+
+    <h2>EDUCATIONAL BACKGROUND</h2>
+    <p><strong>Primary:</strong> Lungog Integrated School <br>
+    Lungog, Narvacan, Ilocos Sur (2010–2017)</p>
+
+    <p><strong>Secondary:</strong> Narvacan National Central High School <br>
+    Paratong, Narvacan, Ilocos Sur (2017–2023)</p>
+
+    <p><strong>Tertiary:</strong> Ilocos Sur Community College <br>
+    Bantay, Ilocos Sur (2023–2027)</p>
+
+    <h2>PROFESSIONAL STRENGTHS</h2>
+    <ul>
+        <li>Ability to learn new technologies and adapt to changing environments</li>
+        <li>Ensuring accuracy and precision in coding, testing, and documentation</li>
+        <li>Fast learner and very willing to persevere and learn new ideas</li>
+    </ul>
+
+    <button class="btn" onclick="downloadResume()">Download as Text File</button>
+</div>
+
+<script>
+function downloadResume() {
+    const text = `
+Resume - Gener Cardenas
+
+Address: Zone 4, Camarao, Narvacan, Ilocos Sur
+Phone: 09534321404
+Email: cardenasgener65@gmail.com
+
+CAREER OBJECTIVES
+Seeking a web development role to create user-friendly websites and improve online experiences.
+
+PERSONAL BACKGROUND
+Date of Birth: September 8, 2005
+Place of Birth: Vigan City
+Civil Status: Single
+Citizenship: Filipino
+Religion: Roman Catholic
+Height: 1.72m
+Weight: 71kg
+Father: Reynante Cardenas
+Mother: Guadalope Cardenas
+
+EDUCATIONAL BACKGROUND
+Primary: Lungog Integrated School (2010–2017)
+Secondary: Narvacan National Central High School (2017–2023)
+Tertiary: Ilocos Sur Community College (2023–2027)
+
+PROFESSIONAL STRENGTHS
+- Ability to learn new technologies
+- Accurate coding, testing, documentation
+- Fast learner, willing to persevere
+`;
+
+    const blob = new Blob([text], { type: "text/plain" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "Gener_Cardenas_Resume.txt";
+    link.click();
+}
+</script>
+
+</body>
+</html>
